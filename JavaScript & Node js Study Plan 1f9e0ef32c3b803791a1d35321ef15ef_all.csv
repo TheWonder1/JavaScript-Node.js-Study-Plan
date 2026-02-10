@@ -1,0 +1,24 @@
+﻿Lesson,Actual Hours,Completion Date,Completion Percentage,Estimated Hours,Exercise,Notes,Parent item,Priority,Scheduled Date,Status,Sub-item
+01 – Prepare Development Environment,0,"May 20, 2025",100%,1,,"Setting up VS Code, Node.js, npm, and other necessary tools for JavaScript development.",,Low,"May 20, 2025",Completed,
+02 – Node.js application files organization,0,"May 20, 2025",100%,1.5,,"Learn about best practices for organizing Node.js application files and folders.
+
+
+",,Low,"May 20, 2025",Completed,
+03 – Variables,0,"May 20, 2025",0%,1,,Understanding variable declarations and scope in JavaScript.,,Medium,"May 20, 2025",Completed,
+04 – Variables – hands-on,0,"May 20, 2025",0%,1.5,,Practice exercises for working with variables.,,Medium,"May 20, 2025",Completed,
+05 – Operators – Arithmetic,0,"May 21, 2025",0%,1,,"Learning about +, -, *, /, % and other arithmetic operators.",,Medium,"May 21, 2025",Completed,
+06 – Operators – Arithmetic – Priorities (order of operations),0,"May 21, 2025",0%,1,,Understanding operator precedence and how to control calculation order.,,Medium,"May 21, 2025",Completed,
+07 – Operators – Arithmetic – hands-on,0,"May 21, 2025",0%,1.5,,Practice exercises for arithmetic operations.,,Medium,"May 21, 2025",Completed,
+08 – Operators – Assignments,0,"May 28, 2025",0%,1,https://docs.truecoders.io/docs/js-operators-exercise,"Learning about =, +=, -=, *=, /= and other assignment operators.",,Medium,"May 21, 2025",Completed,
+09 – Operators – Comparison,0,"May 30, 2025",0%,1,,"Understanding comparison operators like ==, ===, !=, !==, >, <, >=, <=.",,High,"May 21, 2025",In Progress,
+10 – Operators – Logical,0,"May 31, 2025",0%,1,,"Learning about logical operators: &&, ||, and !.",,High,"May 21, 2025",Not Started,
+11 – Statements – if,,"June 1, 2025",,,,,,,"May 21, 2025",Not Started,
+12 – Scopes – const – let,,,,,,,,,,Not Started,
+13 – var global scope accessibility,,,,,,,,,,Not Started,
+14 – var block and function scope accessibility,,,,,,,,,,Not Started,
+15 – const scopes accessibility,,,,,,,,,,Not Started,
+16 – let scopes accessibility,,,,,,,,,,Not Started,
+17 – Statements – for,,,,,,,,,,Not Started,
+18 – Hands-on Exercises,,,,,,,,,,Not Started,
+19 – Hoisting,,,,,,,,,,Not Started,
+20 – Lexical Grammar,,,,,,,,,,Not Started,

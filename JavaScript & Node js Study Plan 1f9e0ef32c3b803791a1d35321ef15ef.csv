@@ -1,0 +1,24 @@
+﻿Lesson,Status,Scheduled Date,Completion Date,Priority,Notes,Exercise
+04 – Variables – hands-on,Completed,"May 20, 2025","May 20, 2025",Medium,Practice exercises for working with variables.,
+03 – Variables,Completed,"May 20, 2025","May 20, 2025",Medium,Understanding variable declarations and scope in JavaScript.,
+02 – Node.js application files organization,Completed,"May 20, 2025","May 20, 2025",Low,"Learn about best practices for organizing Node.js application files and folders.
+
+
+",
+01 – Prepare Development Environment,Completed,"May 20, 2025","May 20, 2025",Low,"Setting up VS Code, Node.js, npm, and other necessary tools for JavaScript development.",
+11 – Statements – if,Not Started,"May 21, 2025","June 1, 2025",,,
+10 – Operators – Logical,Not Started,"May 21, 2025","May 31, 2025",High,"Learning about logical operators: &&, ||, and !.",
+09 – Operators – Comparison,In Progress,"May 21, 2025","May 30, 2025",High,"Understanding comparison operators like ==, ===, !=, !==, >, <, >=, <=.",
+08 – Operators – Assignments,Completed,"May 21, 2025","May 28, 2025",Medium,"Learning about =, +=, -=, *=, /= and other assignment operators.",https://docs.truecoders.io/docs/js-operators-exercise
+07 – Operators – Arithmetic – hands-on,Completed,"May 21, 2025","May 21, 2025",Medium,Practice exercises for arithmetic operations.,
+06 – Operators – Arithmetic – Priorities (order of operations),Completed,"May 21, 2025","May 21, 2025",Medium,Understanding operator precedence and how to control calculation order.,
+05 – Operators – Arithmetic,Completed,"May 21, 2025","May 21, 2025",Medium,"Learning about +, -, *, /, % and other arithmetic operators.",
+20 – Lexical Grammar,Not Started,,,,,
+19 – Hoisting,Not Started,,,,,
+18 – Hands-on Exercises,Not Started,,,,,
+17 – Statements – for,Not Started,,,,,
+16 – let scopes accessibility,Not Started,,,,,
+15 – const scopes accessibility,Not Started,,,,,
+14 – var block and function scope accessibility,Not Started,,,,,
+13 – var global scope accessibility,Not Started,,,,,
+12 – Scopes – const – let,Not Started,,,,,
